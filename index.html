@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caffè Daje – Italian Style Specialty Coffee, Budapest</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="header">
+  <a href="#" class="header-logo">
+    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=150&auto=format&fit=crop" alt="Caffè Daje">
+    <span class="header-logo-text">Caffè Daje</span>
+  </a>
+  <nav>
+    <a href="#story" class="t" data-hu="Rólunk" data-en="About">Rólunk</a>
+    <a href="#gallery" class="t" data-hu="Galéria" data-en="Gallery">Galéria</a>
+    <a href="#menu" class="t" data-hu="Menü" data-en="Menu">Menü</a>
+    <a href="#products" class="t" data-hu="Termékek" data-en="Products">Termékek</a>
+    <a href="#contact" class="t" data-hu="Kapcsolat" data-en="Contact">Kapcsolat</a>
+    <div class="lang-toggle">
+      <button class="lang-btn active" onclick="setLang('hu')">HU</button>
+      <button class="lang-btn" onclick="setLang('en')">EN</button>
+    </div>
+  </nav>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#story" class="t" data-hu="Rólunk" data-en="About" onclick="closeMenu()">Rólunk</a>
+  <a href="#gallery" class="t" data-hu="Galéria" data-en="Gallery" onclick="closeMenu()">Galéria</a>
+  <a href="#menu" class="t" data-hu="Menü" data-en="Menu" onclick="closeMenu()">Menü</a>
+  <a href="#products" class="t" data-hu="Termékek" data-en="Products" onclick="closeMenu()">Termékek</a>
+  <a href="#contact" class="t" data-hu="Kapcsolat" data-en="Contact" onclick="closeMenu()">Kapcsolat</a>
+  <div class="mobile-lang">
+    <button class="lang-btn active" onclick="setLang('hu')">HU</button>
+    <button class="lang-btn" onclick="setLang('en')">EN</button>
+  </div>
+</div>
+
+<section class="hero" id="home">
+  <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1920&auto=format&fit=crop');"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Budapest · 1137 · Katona József u. 37.</p>
+    <h1>Caffè<br><em>Daje</em></h1>
+    <p class="hero-sub t" data-hu="Olasz stílusú specialty kávé" data-en="Italian Style Specialty Coffee">Olasz stílusú specialty kávé</p>
+    <a href="#story" class="hero-cta t" data-hu="Ismerj meg minket" data-en="Discover Our Story">Ismerj meg minket</a>
+  </div>
+  <div class="scroll-hint">
+    <span class="t" data-hu="Görgess" data-en="Scroll">Görgess</span>
+  </div>
+</section>
+
+<section id="story">
+  <div class="story">
+    <div class="story-text reveal">
+      <p class="section-label t" data-hu="A mi történetünk" data-en="Our Story">A mi történetünk</p>
+      <h2 class="section-title">
+        <span class="t" data-hu="A szenvedély" data-en="Passion">A szenvedély</span>
+        <br><em class="t" data-hu="csészébe töltve" data-en="poured into every cup">csészébe töltve</em>
+      </h2>
+      <p class="t" data-hu="A Caffè Daje egy igazi olasz kávézó szívével született meg Budapest XIII. kerületében. Nevünk a római szlengből ered – annyit tesz: 'gyerünk, rajta!' – és ez a szellem hatja át minden egyes csésze kávénkat." data-en="Caffè Daje was born with the heart of a true Italian coffee bar in Budapest's 13th district. Our name comes from Roman slang – meaning 'come on, let's go!' – and that spirit infuses every cup we serve.">A Caffè Daje egy igazi olasz kávézó szívével született meg Budapest XIII. kerületében. Nevünk a római szlengből ered – annyit tesz: 'gyerünk, rajta!' – és ez a szellem hatja át minden egyes csésze kávénkat.</p>
+      <p class="t" data-hu="Martella Roma kávéval dolgozunk, és büszkék vagyunk extrovertáltan arra, hogy az olasz kávékultúra legjobb hagyományait hozzuk el Budapestre – friss péksüteményekkel és válogatott olasz édességekkel kiegészítve." data-en="We work with Martella Roma coffee and are proud to bring the finest traditions of Italian coffee culture to Budapest – complemented by fresh pastries and curated Italian sweets.">Martella Roma kávéval dolgozunk, és büszkék vagyunk arra, hogy az olasz kávékultúra legjobb hagyományait hozzuk el Budapestre – friss péksüteményekkel és válogatott olasz édességekkel kiegészítve.</p>
+    </div>
+    <div class="story-image reveal">
+      <img src="https://images.unsplash.com/photo-1517256064527-09c53b2d0c6b?q=80&w=600&auto=format&fit=crop" alt="Cappuccino és croissant">
+    </div>
+  </div>
+</section>
+
+<section class="gallery-section" id="gallery">
+  <div class="gallery-inner">
+    <div class="gallery-header reveal">
+      <p class="section-label t" data-hu="Pillanatok" data-en="Moments">Pillanatok</p>
+      <h2 class="section-title">
+        <span class="t" data-hu="A kávé" data-en="The Art of">A kávé</span>
+        <em class="t" data-hu="művészete" data-en="Coffee">művészete</em>
+      </h2>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-151097252790b-af4f42d91dfa?q=80&w=800&auto=format&fit=crop" alt="Espresso cseppek">
+        <div class="gallery-overlay"><span class="t" data-hu="Espresso" data-en="Espresso">Espresso</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=800&auto=format&fit=crop" alt="Espresso pohárba">
+        <div class="gallery-overlay"><span class="t" data-hu="A tökéletes húzás" data-en="The Perfect Pull">A tökéletes húzás</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=800&auto=format&fit=crop" alt="Takeaway kávé">
+        <div class="gallery-overlay"><span class="t" data-hu="Úton is velünk" data-en="On the Go">Úton is velünk</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=800&auto=format&fit=crop" alt="Kávépörkölés">
+        <div class="gallery-overlay"><span class="t" data-hu="Pörkölés" data-en="Roasting">Pörkölés</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=800&auto=format&fit=crop" alt="Olasz termékek">
+        <div class="gallery-overlay"><span class="t" data-hu="Olasz finomságok" data-en="Italian Delicacies">Olasz finomságok</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="menu-section">
+    <div class="menu-header reveal">
+      <p class="section-label t" data-hu="Kínálatunk" data-en="Our Offering">Kínálatunk</p>
+      <h2 class="section-title">
+        <span class="t" data-hu="Az ital" data-en="The">Az ital</span><em class="t" data-hu="lap" data-en="Menu">lap</em>
+      </h2>
+    </div>
+    <div class="menu-categories reveal">
+      <button class="menu-tab active" onclick="showTab(this,'espresso')" data-hu="Espresso" data-en="Espresso">Espresso</button>
+      <button class="menu-tab" onclick="showTab(this,'milk')" data-hu="Tejeskávék" data-en="Milk Coffees">Tejeskávék</button>
+      <button class="menu-tab" onclick="showTab(this,'filter')" data-hu="Filter" data-en="Filter">Filter</button>
+      <button class="menu-tab" onclick="showTab(this,'food')" data-hu="Ennivaló" data-en="Food">Ennivaló</button>
+    </div>
+    
+    <div id="tab-espresso" class="menu-panel active reveal">
+      <div class="menu-item"><div><div class="menu-item-name">Espresso</div><div class="menu-item-desc t" data-hu="Tömör, intenzív – az olasz klasszikus" data-en="Bold and intense – the Italian classic">Tömör, intenzív – az olasz klasszikus</div></div><span class="menu-item-price">750 Ft</span></div>
+      <div class="menu-item"><div><div class="menu-item-name">Doppio</div><div class="menu-item-desc t" data-hu="Dupla espresso" data-en="Double espresso">Dupla espresso</div></div><span class="menu-item-price">950 Ft</span></div>
+      <div class="menu-item"><div><div class="menu-item-name">Americano</div><div class="menu-item-desc t" data-hu="Espresso vízzel hosszítva" data-en="Espresso extended with hot water">Espresso vízzel hosszítva</div></div><span class="menu-item-price">850 Ft</span></div>
+      <div class="menu-item"><div><div class="menu-item-name">Macchiato</div><div class="menu-item-desc t" data-hu="Espresso kevés tejhabbal" data-en="Espresso with a touch of foam">Espresso kevés tejhabbal</div></div><span class="menu-item-price">800 Ft</span></div>
+    </div>
+    
+    <div id="tab-milk" class="menu-panel">
+      <div class="menu-item"><div><div class="menu-item-name">Cappuccino</div><div class="menu-item-desc t" data-hu="Klasszikus olasz arányokkal" data-en="Classic Italian proportions">Klasszikus olasz arányokkal</div></div><span class="menu-item-price">990 Ft</span></div>
+      <div class="menu-item"><div><div class="menu-item-name">Caffè Latte</div><div class="menu-item-desc t" data-hu="Bársonyos tejhab, lágy ízvilág" data-en="Silky foam, gentle and smooth">Bársonyos tejhab, lágy ízvilág</div></div><span class="menu-item-price">1 050 Ft</span></div>
+      <div class="menu-item"><div><div class="menu-item-name">Flat White</div><div class="menu-item-desc t" data-hu="Erős espresso, kevesebb tej" data-en="Strong espresso, less milk">Erős espresso, kevesebb tej</div></div><span class="menu-item-price">1 100 Ft</span></div>
+      <div class="menu-item"><div><div class="menu-item-name">Cortado</div><div class="menu-item-desc t" data-hu="Egyenlő arányú kávé és tej" data-en="Equal parts espresso and milk">Egyenlő arányú kávé és tej</div></div><span class="menu-item-price">980 Ft</span></div>
+    </div>
+    
+    <div id="tab-filter" class="menu-panel">
+      <div class="menu-item"><div><div class="menu-item-name">Filter Kávé</div><div class="menu-item-desc t" data-hu="Napi pörkölt, kézi főzés" data-en="Daily roast, hand-brewed">Napi pörkölt, kézi főzés</div></div><span class="menu-item-price">890 Ft</span></div>
+      <div class="menu-item"><div><div class="menu-item-name">Cold Brew</div><div class="menu-item-desc t" data-hu="12 órán át áztatva, hidegen tálalva" data-en="12-hour steep, served cold">12 órán át áztatva, hidegen tálalva</div></div><span class="menu-item-price">1 150 Ft</span></div>
+      <div class="menu-item"><div><div class="menu-item-name">Iced Latte</div><div class="menu-item-desc t" data-hu="Espresso, tej, jéggel" data-en="Espresso, milk, over ice">Espresso, tej, jéggel</div></div><span class="menu-item-price">1 200 Ft</span></div>
+    </div>
+    
+    <div id="tab-food" class="menu-panel">
+      <div class="menu-item"><div><div class="menu-item-name">Cornetto</div><div class="menu-item-desc t" data-hu="Friss olasz croissant, vajas" data-en="Fresh Italian croissant, buttery">Friss olasz croissant, vajas</div></div><span class="menu-item-price">650 Ft</span></div>
+      <div class="menu-item"><div><div class="menu-item-name">Pandorino Classico</div><div class="menu-item-desc t" data-hu="Mini olasz ünnepi sütemény – Borsari" data-en="Mini Italian festive cake – Borsari">Mini olasz ünnepi sütemény – Borsari</div></div><span class="menu-item-price">790 Ft</span></div>
+      <div class="menu-item"><div><div class="menu-item-name">Cuore di Crostata</div><div class="menu-item-desc t" data-hu="Olasz lekváros sütemény, sárgabarack" data-en="Italian jam tart, apricot">Olasz lekváros sütemény, sárgabarack</div></div><span class="menu-item-price">720 Ft</span></div>
+      <div class="menu-item"><div><div class="menu-item-name">Tam Tam al Cioccolato</div><div class="menu-item-desc t" data-hu="Puha csokoládés muffin – Bahlsen" data-en="Soft chocolate muffin – Bahlsen">Puha csokoládés muffin – Bahlsen</div></div><span class="menu-item-price">580 Ft</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="products-section" id="products">
+  <div class="products-inner">
+    <div class="products-header reveal">
+      <p class="section-label t" data-hu="Vásárolj haza" data-en="Take Home">Vásárolj haza</p>
+      <h2 class="section-title">
+        <span class="t" data-hu="Caffè Daje" data-en="Caffè Daje">Caffè Daje</span>
+        <em class="t" data-hu="termékek" data-en="Products">termékek</em>
+      </h2>
+      <p class="products-sub t" data-hu="Saját pörköltű kávénk 250g és 1kg kiszerelésben is elérhető. Vidd haza az olasz kávézó hangulatát!" data-en="Our own-roast coffee is available in 250g and 1kg. Bring the Italian coffee bar experience home!">Saját pörköltű kávénk 250g és 1kg kiszerelésben is elérhető. Vidd haza az olasz kávézó hangulatát!</p>
+    </div>
+    <div class="products-grid reveal">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=600&auto=format&fit=crop" alt="Caffè Daje kávé">
+          <div class="product-img-overlay"></div>
+        </div>
+        <div class="product-info">
+          <p class="product-name t" data-hu="Kávé – 250g / 1kg" data-en="Coffee – 250g / 1kg">Kávé – 250g / 1kg</p>
+          <p class="product-desc t" data-hu="Medium roast, olasz stílusú specialty blend. Szemes vagy őrölt formában." data-en="Medium roast, Italian-style specialty blend. Whole bean or ground.">Medium roast, olasz stílusú specialty blend. Szemes vagy őrölt formában.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=600&auto=format&fit=crop" alt="Kávépörkölés">
+          <div class="product-img-overlay"></div>
+        </div>
+        <div class="product-info">
+          <p class="product-name t" data-hu="Frissen pörkölt" data-en="Freshly Roasted">Frissen pörkölt</p>
+          <p class="product-desc t" data-hu="Kis adagokban pörkölt kávé, maximális frissességgel. Minden heti szállítmány friss pörkölttel érkezik." data-en="Small-batch roasted for maximum freshness. Each weekly delivery arrives fresh from the roaster.">Kis adagokban pörkölt kávé, maximális frissességgel. Minden heti szállítmány friss pörkölttel érkezik.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=600&auto=format&fit=crop" alt="Olasz édességek">
+          <div class="product-img-overlay"></div>
+        </div>
+        <div class="product-info">
+          <p class="product-name t" data-hu="Olasz édességek" data-en="Italian Sweets">Olasz édességek</p>
+          <p class="product-desc t" data-hu="Pandorino, Grisbi, Crostata, Tam Tam – válogatott olasz sütemények és csokik." data-en="Pandorino, Grisbi, Crostata, Tam Tam – a curated selection of Italian pastries and chocolates.">Pandorino, Grisbi, Crostata, Tam Tam – válogatott olasz sütemények és csokik.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact-inner">
+    <div class="contact-header reveal">
+      <p class="section-label t" data-hu="Megtalálsz minket" data-en="Find Us">Megtalálsz minket</p>
+      <h2 class="section-title">
+        <span class="t" data-hu="Látogass el" data-en="Come">Látogass el</span>
+        <em class="t" data-hu="hozzánk" data-en="visit us">hozzánk</em>
+      </h2>
+    </div>
+    <div class="map-wrap reveal">
+      <iframe
+        src="https://maps.google.com/maps?q=Budapest,%20Katona%20J%C3%B3zsef%20u.%2037&t=&z=15&ie=UTF8&iwloc=&output=embed"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Caffè Daje térkép">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=150&auto=format&fit=crop" alt="Caffè Daje">
+      <p class="t" data-hu="Olasz stílusú specialty kávézó Budapest szívében. Minden csésze egy kis Róma – a te mindennapjaidban." data-en="Italian-style specialty coffee bar in the heart of Budapest. Every cup is a little piece of Rome in your everyday life.">Olasz stílusú specialty kávézó Budapest szívében. Minden csésze egy kis Róma – a te mindennapjaidban.</p>
+      <div class="social-links">
+        <a href="https://www.facebook.com/p/Caff%C3%A8Daje-100062977582319/" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/caffedaje/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4 class="t" data-hu="Nyitvatartás" data-en="Hours">Nyitvatartás</h4>
+      <p class="t" data-hu="Hétfő – Péntek" data-en="Monday – Friday">Hétfő – Péntek</p>
+      <p>06:53 – 16:57</p>
+      <p class="t" data-hu="Szombat" data-en="Saturday">Szombat</p>
+      <p>07:00 – 13:00</p>
+      <p class="t" data-hu="Vasárnap: Zárva" data-en="Sunday: Closed">Vasárnap: Zárva</p>
+    </div>
+    <div class="footer-col">
+      <h4 class="t" data-hu="Kapcsolat" data-en="Contact">Kapcsolat</h4>
+      <p>1137 Budapest</p>
+      <p>Katona József u. 37.</p>
+      <br>
+      <a href="https://www.facebook.com/p/Caff%C3%A8Daje-100062977582319/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/caffedaje/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 Caffè Daje – Italian Style Specialty Coffee, Budapest</p>
+    <p class="t" data-hu="XIII. kerület · Katona József u. 37." data-en="13th district · Katona József u. 37.">XIII. kerület · Katona József u. 37.</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()">×</button>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
